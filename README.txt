@@ -1,0 +1,1 @@
+Anleitung: Alle Dateien im Hauptordner bei GitHub hochladen. Schrift: Atkinson Hyperlegible (SIL OFL) als woff2 in /fonts/AtkinsonHyperlegible-Regular.woff2 ablegen, sonst wird eine Systemschrift genutzt. Gelbe gestrichelte Boxen = Platzhalter für deine Texte.
