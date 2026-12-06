@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  
+  <rect x="5" y="10" width="40" height="32" rx="8" fill="#0B6E8A" />
+  <polygon points="15,42 25,42 12,52" fill="#0B6E8A" />
+  
+  <rect x="13" y="18" width="24" height="4" rx="2" fill="#F4B400" />
+  <rect x="13" y="26" width="16" height="4" rx="2" fill="#FFFFFF" />
+  
+  <text x="56" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#0F172A">Textor</text>
+</svg>
